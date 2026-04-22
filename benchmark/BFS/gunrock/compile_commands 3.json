@@ -1,0 +1,944 @@
+[
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/sssp",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/sssp.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/sssp/sssp.cu -o CMakeFiles/sssp.dir/sssp.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/sssp/sssp.cu",
+  "output": "examples/algorithms/sssp/CMakeFiles/sssp.dir/sssp.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/sssp",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/sssp.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/sssp/CMakeFiles/sssp.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/sssp",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/sssp.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/sssp/CMakeFiles/sssp.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/bfs_perf.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bfs/bfs.cu -o CMakeFiles/bfs_perf.dir/bfs.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bfs/bfs.cu",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_perf.dir/bfs.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bfs_perf.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_perf.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bfs_perf.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_perf.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DPOWER -DSM_TARGET=80 --options-file CMakeFiles/bfs_power.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bfs/bfs.cu -o CMakeFiles/bfs_power.dir/bfs.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bfs/bfs.cu",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_power.dir/bfs.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DPOWER -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bfs_power.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_power.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bfs",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DPOWER -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bfs_power.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/bfs/CMakeFiles/bfs_power.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/pr",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/pr.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/pr/pr.cu -o CMakeFiles/pr.dir/pr.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/pr/pr.cu",
+  "output": "examples/algorithms/pr/CMakeFiles/pr.dir/pr.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/pr",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/pr.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/pr/CMakeFiles/pr.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/pr",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/pr.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/pr/CMakeFiles/pr.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bc",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/bc.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bc/bc.cu -o CMakeFiles/bc.dir/bc.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/bc/bc.cu",
+  "output": "examples/algorithms/bc/CMakeFiles/bc.dir/bc.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bc",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bc.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/bc/CMakeFiles/bc.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/bc",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/bc.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/bc/CMakeFiles/bc.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/color",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/color.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/color/color.cu -o CMakeFiles/color.dir/color.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/color/color.cu",
+  "output": "examples/algorithms/color/CMakeFiles/color.dir/color.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/color",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/color.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/color/CMakeFiles/color.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/color",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/color.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/color/CMakeFiles/color.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/geo",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/geo.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/geo/geo.cu -o CMakeFiles/geo.dir/geo.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/geo/geo.cu",
+  "output": "examples/algorithms/geo/CMakeFiles/geo.dir/geo.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/geo",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/geo.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/geo/CMakeFiles/geo.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/geo",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/geo.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/geo/CMakeFiles/geo.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/ppr",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/ppr.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/ppr/ppr.cu -o CMakeFiles/ppr.dir/ppr.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/ppr/ppr.cu",
+  "output": "examples/algorithms/ppr/CMakeFiles/ppr.dir/ppr.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/ppr",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/ppr.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/ppr/CMakeFiles/ppr.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/ppr",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/ppr.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/ppr/CMakeFiles/ppr.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/hits",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/hits.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/hits/hits.cu -o CMakeFiles/hits.dir/hits.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/hits/hits.cu",
+  "output": "examples/algorithms/hits/CMakeFiles/hits.dir/hits.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/hits",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/hits.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/hits/CMakeFiles/hits.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/hits",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/hits.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/hits/CMakeFiles/hits.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/kcore",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/kcore.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/kcore/kcore.cu -o CMakeFiles/kcore.dir/kcore.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/kcore/kcore.cu",
+  "output": "examples/algorithms/kcore/CMakeFiles/kcore.dir/kcore.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/kcore",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/kcore.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/kcore/CMakeFiles/kcore.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/kcore",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/kcore.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/kcore/CMakeFiles/kcore.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spmv",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/spmv.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/spmv/spmv.cu -o CMakeFiles/spmv.dir/spmv.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/spmv/spmv.cu",
+  "output": "examples/algorithms/spmv/CMakeFiles/spmv.dir/spmv.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spmv",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spmv.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/spmv/CMakeFiles/spmv.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spmv",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spmv.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/spmv/CMakeFiles/spmv.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spgemm",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/spgemm.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/spgemm/spgemm.cu -o CMakeFiles/spgemm.dir/spgemm.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/spgemm/spgemm.cu",
+  "output": "examples/algorithms/spgemm/CMakeFiles/spgemm.dir/spgemm.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spgemm",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spgemm.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/spgemm/CMakeFiles/spgemm.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/spgemm",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spgemm.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/spgemm/CMakeFiles/spgemm.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/mst",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/mst.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/mst/mst.cu -o CMakeFiles/mst.dir/mst.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/mst/mst.cu",
+  "output": "examples/algorithms/mst/CMakeFiles/mst.dir/mst.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/mst",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/mst.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/mst/CMakeFiles/mst.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/mst",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/mst.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/mst/CMakeFiles/mst.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/tc",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/tc.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/tc/tc.cu -o CMakeFiles/tc.dir/tc.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/tc/tc.cu",
+  "output": "examples/algorithms/tc/CMakeFiles/tc.dir/tc.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/tc",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/tc.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/tc/CMakeFiles/tc.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/tc",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/tc.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/tc/CMakeFiles/tc.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/experimental/async",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/async_bfs.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/experimental/async/async_bfs.cu -o CMakeFiles/async_bfs.dir/async_bfs.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/algorithms/experimental/async/async_bfs.cu",
+  "output": "examples/algorithms/experimental/async/CMakeFiles/async_bfs.dir/async_bfs.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/experimental/async",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/async_bfs.dir/__/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/algorithms/experimental/async/CMakeFiles/async_bfs.dir/__/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/algorithms/experimental/async",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/async_bfs.dir/__/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/algorithms/experimental/async/CMakeFiles/async_bfs.dir/__/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/cmd",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/cmd.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/tools/cmd/cmd.cu -o CMakeFiles/cmd.dir/cmd.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/tools/cmd/cmd.cu",
+  "output": "examples/tools/cmd/CMakeFiles/cmd.dir/cmd.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/cmd",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/cmd.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/tools/cmd/CMakeFiles/cmd.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/cmd",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/cmd.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/tools/cmd/CMakeFiles/cmd.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/csr_binary",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/csr_binary.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/tools/csr_binary/csr_binary.cu -o CMakeFiles/csr_binary.dir/csr_binary.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/tools/csr_binary/csr_binary.cu",
+  "output": "examples/tools/csr_binary/CMakeFiles/csr_binary.dir/csr_binary.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/csr_binary",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/csr_binary.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/tools/csr_binary/CMakeFiles/csr_binary.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/csr_binary",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/csr_binary.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/tools/csr_binary/CMakeFiles/csr_binary.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/nearest_neighbor",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/nearest_neighbor.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/tools/nearest_neighbor/nearest_neighbor.cu -o CMakeFiles/nearest_neighbor.dir/nearest_neighbor.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/tools/nearest_neighbor/nearest_neighbor.cu",
+  "output": "examples/tools/nearest_neighbor/CMakeFiles/nearest_neighbor.dir/nearest_neighbor.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/nearest_neighbor",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/nearest_neighbor.dir/__/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/tools/nearest_neighbor/CMakeFiles/nearest_neighbor.dir/__/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/tools/nearest_neighbor",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/nearest_neighbor.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/tools/nearest_neighbor/CMakeFiles/nearest_neighbor.dir/__/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/copy_ctor.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/copy_ctor.cu -o CMakeFiles/copy_ctor.dir/copy_ctor.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/copy_ctor.cu",
+  "output": "examples/experiments/CMakeFiles/copy_ctor.dir/copy_ctor.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/copy_ctor.dir/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/experiments/CMakeFiles/copy_ctor.dir/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/copy_ctor.dir/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/experiments/CMakeFiles/copy_ctor.dir/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/diamond.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/diamond.cu -o CMakeFiles/diamond.dir/diamond.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/diamond.cu",
+  "output": "examples/experiments/CMakeFiles/diamond.dir/diamond.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/diamond.dir/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/experiments/CMakeFiles/diamond.dir/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/diamond.dir/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/experiments/CMakeFiles/diamond.dir/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/shared_ptr.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/shared_ptr.cu -o CMakeFiles/shared_ptr.dir/shared_ptr.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/shared_ptr.cu",
+  "output": "examples/experiments/CMakeFiles/shared_ptr.dir/shared_ptr.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/shared_ptr.dir/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/experiments/CMakeFiles/shared_ptr.dir/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/shared_ptr.dir/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/experiments/CMakeFiles/shared_ptr.dir/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/templated.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/templated.cu -o CMakeFiles/templated.dir/templated.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/templated.cu",
+  "output": "examples/experiments/CMakeFiles/templated.dir/templated.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/templated.dir/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/experiments/CMakeFiles/templated.dir/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/templated.dir/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/experiments/CMakeFiles/templated.dir/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/spmm.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/spmm.cu -o CMakeFiles/spmm.dir/spmm.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/examples/experiments/spmm.cu",
+  "output": "examples/experiments/CMakeFiles/spmm.dir/spmm.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spmm.dir/__/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "examples/experiments/CMakeFiles/spmm.dir/__/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/examples/experiments",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -O3 -DNDEBUG -o CMakeFiles/spmm.dir/__/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "examples/experiments/CMakeFiles/spmm.dir/__/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/src/gmock-all.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/src/gmock-all.cc",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/src/gmock_main.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googlemock/src/gmock_main.cc",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/src/gtest-all.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/src/gtest-all.cc",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/src/gtest_main.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/src/gtest_main.cc",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/unittests",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/unittests.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/unittests/unittests.cu -o CMakeFiles/unittests.dir/unittests.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/unittests/unittests.cu",
+  "output": "unittests/CMakeFiles/unittests.dir/unittests.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/unittests",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -o CMakeFiles/unittests.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "unittests/CMakeFiles/unittests.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/unittests",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/usr/local/cuda/targets/x86_64-linux/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/googletest/googletest -O3 -DNDEBUG -o CMakeFiles/unittests.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "unittests/CMakeFiles/unittests.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/externals/fmt-build",
+  "command": "/usr/bin/c++ -DFMT_LIB_EXPORT -Dfmt_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -O3 -DNDEBUG -fPIC -o CMakeFiles/fmt.dir/src/format.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/src/format.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/src/format.cc",
+  "output": "externals/fmt-build/CMakeFiles/fmt.dir/src/format.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/externals/fmt-build",
+  "command": "/usr/bin/c++ -DFMT_LIB_EXPORT -Dfmt_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -O3 -DNDEBUG -fPIC -o CMakeFiles/fmt.dir/src/os.cc.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/src/os.cc",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/src/os.cc",
+  "output": "externals/fmt-build/CMakeFiles/fmt.dir/src/os.cc.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/axes_metadata.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/axes_metadata.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/axes_metadata.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/axes_metadata.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/axis_base.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/axis_base.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/axis_base.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/axis_base.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/benchmark_base.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/benchmark_base.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/benchmark_base.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/benchmark_base.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/benchmark_manager.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/benchmark_manager.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/benchmark_manager.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/benchmark_manager.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/blocking_kernel.cu -o CMakeFiles/nvbench.dir/blocking_kernel.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/blocking_kernel.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/blocking_kernel.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/criterion_manager.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/criterion_manager.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/criterion_manager.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/criterion_manager.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/csv_printer.cu -o CMakeFiles/nvbench.dir/csv_printer.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/csv_printer.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/csv_printer.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/cuda_call.cu -o CMakeFiles/nvbench.dir/cuda_call.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/cuda_call.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/cuda_call.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/device_info.cu -o CMakeFiles/nvbench.dir/device_info.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/device_info.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/device_info.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/device_manager.cu -o CMakeFiles/nvbench.dir/device_manager.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/device_manager.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/device_manager.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/float64_axis.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/float64_axis.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/float64_axis.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/float64_axis.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/int64_axis.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/int64_axis.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/int64_axis.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/int64_axis.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/markdown_printer.cu -o CMakeFiles/nvbench.dir/markdown_printer.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/markdown_printer.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/markdown_printer.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/named_values.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/named_values.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/named_values.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/named_values.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/option_parser.cu -o CMakeFiles/nvbench.dir/option_parser.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/option_parser.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/option_parser.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/printer_base.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/printer_base.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/printer_base.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/printer_base.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/printer_multiplex.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/printer_multiplex.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/printer_multiplex.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/printer_multiplex.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/runner.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/runner.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/runner.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/runner.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/state.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/state.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/state.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/state.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/stopping_criterion.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/stopping_criterion.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/stopping_criterion.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/stopping_criterion.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/string_axis.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/string_axis.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/string_axis.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/string_axis.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/type_axis.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/type_axis.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/type_axis.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/type_axis.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/type_strings.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/type_strings.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/type_strings.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/type_strings.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/detail/entropy_criterion.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/entropy_criterion.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/entropy_criterion.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/entropy_criterion.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cold.cu -o CMakeFiles/nvbench.dir/detail/measure_cold.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cold.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/measure_cold.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/detail/measure_cpu_only.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cpu_only.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cpu_only.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/measure_cpu_only.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_hot.cu -o CMakeFiles/nvbench.dir/detail/measure_hot.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_hot.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/measure_hot.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/detail/state_generator.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/state_generator.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/state_generator.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/state_generator.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/detail/stdrel_criterion.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/stdrel_criterion.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/stdrel_criterion.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/stdrel_criterion.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/detail/gpu_frequency.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/gpu_frequency.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/gpu_frequency.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/gpu_frequency.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/timestamps_kernel.cu -o CMakeFiles/nvbench.dir/detail/timestamps_kernel.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/timestamps_kernel.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/timestamps_kernel.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/internal/nvml.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/internal/nvml.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/internal/nvml.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/internal/nvml.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cupti.cu -o CMakeFiles/nvbench.dir/detail/measure_cupti.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/detail/measure_cupti.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/detail/measure_cupti.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/bin/c++ -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -I/workspace/Cubie/benchmark/BFS/gunrock/externals/fmt-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/detail -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -isystem /workspace/Cubie/benchmark/BFS/gunrock/externals/nlohmann_json-src/include -O3 -DNDEBUG -fPIC -Wall -Wextra -Wconversion -Woverloaded-virtual -Wcast-qual -Wpointer-arith -Wunused-parameter -Wvla -Wno-gnu-line-marker -o CMakeFiles/nvbench.dir/cupti_profiler.cxx.o -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/cupti_profiler.cxx",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/cupti_profiler.cxx",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/cupti_profiler.cxx.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_SHARED -DFMT_USE_BITINT=0 -Dnvbench_EXPORTS --options-file CMakeFiles/nvbench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -Xcudafe=--diag_suppress=186 -Xcudafe=--diag_suppress=940 -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/json_printer.cu -o CMakeFiles/nvbench.dir/json_printer.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/json_printer.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.dir/json_printer.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_USE_BITINT=0 --options-file CMakeFiles/nvbench.main.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIC -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/main.cu -o CMakeFiles/nvbench.main.dir/main.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/nvbench/main.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/nvbench/CMakeFiles/nvbench.main.dir/main.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/exec",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DFMT_USE_BITINT=0 --options-file CMakeFiles/nvbench.ctl.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" -Xcompiler=-fPIE -Xcompiler=-Wall -Xcompiler=-Wextra -Xcompiler=-Wconversion -Xcompiler=-Woverloaded-virtual -Xcompiler=-Wcast-qual -Xcompiler=-Wpointer-arith -Xcompiler=-Wunused-parameter -Xcompiler=-Wvla -Xcompiler=-Wno-gnu-line-marker -Xcudafe=--display_error_number -Wno-deprecated-gpu-targets -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/exec/nvbench-ctl.cu -o CMakeFiles/nvbench.ctl.dir/nvbench-ctl.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src/exec/nvbench-ctl.cu",
+  "output": "/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build/exec/CMakeFiles/nvbench.ctl.dir/nvbench-ctl.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/for.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/for.cu -o CMakeFiles/for.dir/for.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/for.cu",
+  "output": "benchmarks/CMakeFiles/for.dir/for.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/for.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/for.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/for.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/for.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/bc_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/bc_bench.cu -o CMakeFiles/bc_bench.dir/bc_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/bc_bench.cu",
+  "output": "benchmarks/CMakeFiles/bc_bench.dir/bc_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/bc_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/bc_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/bc_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/bc_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/bfs_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/bfs_bench.cu -o CMakeFiles/bfs_bench.dir/bfs_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/bfs_bench.cu",
+  "output": "benchmarks/CMakeFiles/bfs_bench.dir/bfs_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/bfs_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/bfs_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/bfs_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/bfs_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/color_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/color_bench.cu -o CMakeFiles/color_bench.dir/color_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/color_bench.cu",
+  "output": "benchmarks/CMakeFiles/color_bench.dir/color_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/color_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/color_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/color_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/color_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/geo_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/geo_bench.cu -o CMakeFiles/geo_bench.dir/geo_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/geo_bench.cu",
+  "output": "benchmarks/CMakeFiles/geo_bench.dir/geo_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/geo_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/geo_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/geo_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/geo_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/hits_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/hits_bench.cu -o CMakeFiles/hits_bench.dir/hits_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/hits_bench.cu",
+  "output": "benchmarks/CMakeFiles/hits_bench.dir/hits_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/hits_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/hits_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/hits_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/hits_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/kcore_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/kcore_bench.cu -o CMakeFiles/kcore_bench.dir/kcore_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/kcore_bench.cu",
+  "output": "benchmarks/CMakeFiles/kcore_bench.dir/kcore_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/kcore_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/kcore_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/kcore_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/kcore_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/mst_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/mst_bench.cu -o CMakeFiles/mst_bench.dir/mst_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/mst_bench.cu",
+  "output": "benchmarks/CMakeFiles/mst_bench.dir/mst_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/mst_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/mst_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/mst_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/mst_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/ppr_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/ppr_bench.cu -o CMakeFiles/ppr_bench.dir/ppr_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/ppr_bench.cu",
+  "output": "benchmarks/CMakeFiles/ppr_bench.dir/ppr_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/ppr_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/ppr_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/ppr_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/ppr_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/pr_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/pr_bench.cu -o CMakeFiles/pr_bench.dir/pr_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/pr_bench.cu",
+  "output": "benchmarks/CMakeFiles/pr_bench.dir/pr_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/pr_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/pr_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/pr_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/pr_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/spgemm_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/spgemm_bench.cu -o CMakeFiles/spgemm_bench.dir/spgemm_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/spgemm_bench.cu",
+  "output": "benchmarks/CMakeFiles/spgemm_bench.dir/spgemm_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/spgemm_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/spgemm_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/spgemm_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/spgemm_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/spmv_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/spmv_bench.cu -o CMakeFiles/spmv_bench.dir/spmv_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/spmv_bench.cu",
+  "output": "benchmarks/CMakeFiles/spmv_bench.dir/spmv_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/spmv_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/spmv_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/spmv_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/spmv_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/sssp_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/sssp_bench.cu -o CMakeFiles/sssp_bench.dir/sssp_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/sssp_bench.cu",
+  "output": "benchmarks/CMakeFiles/sssp_bench.dir/sssp_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/sssp_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/sssp_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/sssp_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/sssp_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 --options-file CMakeFiles/tc_bench.dir/includes_CUDA.rsp -O3 -DNDEBUG \"--generate-code=arch=compute_80,code=[compute_80,sm_80]\" --expt-extended-lambda --expt-relaxed-constexpr --use_fast_math -x cu -c /workspace/Cubie/benchmark/BFS/gunrock/benchmarks/tc_bench.cu -o CMakeFiles/tc_bench.dir/tc_bench.cu.o",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/benchmarks/tc_bench.cu",
+  "output": "benchmarks/CMakeFiles/tc_bench.dir/tc_bench.cu.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/cc -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/tc_bench.dir/__/include/gunrock/util/gitsha1make.c.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/util/gitsha1make.c",
+  "output": "benchmarks/CMakeFiles/tc_bench.dir/__/include/gunrock/util/gitsha1make.c.o"
+},
+{
+  "directory": "/workspace/Cubie/benchmark/BFS/gunrock/build/benchmarks",
+  "command": "/usr/bin/c++ -DESSENTIALS_COLLECT_METRICS=0 -DESSENTIALS_VERSION=2.1.0 -DGIT_SHA1=\\\"cc0df5a5da913be3659107e5f36eaa216867e135\\\" -DSM_TARGET=80 -I/workspace/Cubie/benchmark/BFS/gunrock/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cxxopts-src/include -I/workspace/Cubie/benchmark/BFS/gunrock/externals/moderngpu-src/src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/cmake-modules -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-src -I/workspace/Cubie/benchmark/BFS/gunrock/externals/nvbench-build -isystem /usr/local/cuda/targets/x86_64-linux/include -isystem /usr/local/cuda/include -O3 -DNDEBUG -o CMakeFiles/tc_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o -c /workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "file": "/workspace/Cubie/benchmark/BFS/gunrock/include/gunrock/io/detail/mmio.cpp",
+  "output": "benchmarks/CMakeFiles/tc_bench.dir/__/include/gunrock/io/detail/mmio.cpp.o"
+}
+]
